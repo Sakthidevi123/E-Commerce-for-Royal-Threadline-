@@ -1,6 +1,7 @@
 ﻿# Royal Threadline — Football Jersey E-Commerce
 
-![Royal Threadline logo](public/assets/brand/logo.png)
+<img width="1903" height="920" alt="image" src="https://github.com/user-attachments/assets/3c277309-1fe0-4f20-8b2a-3157f7461262" />
+
 
 Royal Threadline is a full-stack storefront for football jerseys, with a responsive React and TypeScript interface and Supabase services for authentication, catalog data, and order workflows.
 
