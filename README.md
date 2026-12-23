@@ -1,10 +1,9 @@
-﻿# Royal Threadline — Football Jersey E-Commerce
-
-<img width="1903" height="920" alt="image" src="https://github.com/user-attachments/assets/3c277309-1fe0-4f20-8b2a-3157f7461262" />
-
+﻿# Royal Threadline — Football Jersey E-Commerce0
+ 
 A full-stack football jersey e-commerce platform built to provide a seamless online shopping experience, with customer accounts, product management, order processing, and an admin dashboard.
 
 🌐 **Live Website:** https://royalthreadline.vercel.app/
+<img width="1903" height="920" alt="image" src="https://github.com/user-attachments/assets/3c277309-1fe0-4f20-8b2a-3157f7461262" />
 
 <img width="1900" height="847" alt="image" src="https://github.com/user-attachments/assets/29f2470a-adaa-4401-9660-f476923bd18e" />
 
